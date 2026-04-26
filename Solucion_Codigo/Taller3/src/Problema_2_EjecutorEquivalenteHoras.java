@@ -3,14 +3,11 @@ class EquivalenteHoras{
     public int minutos;
     public int segundos;
     public int dias;
-
-    public EquivalenteHoras() {
-    }
-
+    public EquivalenteHoras() {}
     public EquivalenteHoras(int horas) {
         this.horas = horas;
     }
-    public void calcularEquivalenteHoras(){
+    public void calcularEquivalentes(){
         this.minutos = this.horas * 60;
         this.segundos = this.horas * 3600;
         this.dias = this.horas / 24;
@@ -18,14 +15,14 @@ class EquivalenteHoras{
 
     @Override
     public String toString() {
-        return "EquivalenteHoras{" + "horas= " + horas + ", minutos= " + minutos + ", segundos= " + segundos + ", dias= " + dias + '}';
+        return "EquivalenteHoras{" + "horas=" + horas + ", minutos=" + minutos + ", segundos=" + segundos + ", dias=" + dias + '}';
     }
     
 }
-public class Poblema_2_EjecutorEquivalenteHoras {
+public class Problema_2_EjecutorEquivalenteHoras {
     public static void main(String[] args) {
         EquivalenteHoras eh1 = new EquivalenteHoras(2);
-        eh1.calcularEquivalenteHoras();
-        System.out.println("Equivalente Hora 1: "+eh1);
+        eh1.calcularEquivalentes();
+        System.out.println("Eh1: "+ eh1);
     }
 }
