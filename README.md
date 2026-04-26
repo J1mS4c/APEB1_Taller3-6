@@ -14,51 +14,51 @@ ___
 
 ## Problema 1
 
-Elaborar una solución que calcule e imprima el costo de un terreno rectangular; se tiene como datos el ancho y el largo en metros; el valor del metro cuadrado. El area del terreno es igual a largo por ancho. El costo del terreno es igual al valor del metro cuadrado por el área del terreno. Luego del análisis se decide usar las siguientes entidades:
+- Elaborar una solución que calcule e imprima el costo de un terreno rectangular; se tiene como datos el ancho y el largo en metros; el valor del metro cuadrado. El area del terreno es igual a largo por ancho. El costo del terreno es igual al valor del metro cuadrado por el área del terreno. Luego del análisis se decide usar las siguientes entidades:
 
-* Entidades o Clases
-	* Terreno 
-	* Ejecutor
-* Terreno, tiene los siguientes atributos
-	* costo_terreno
-	* ancho
-	* largo
-	* area
-	* valorMetroCuadrado
-* Ejecutor (clase de prueba)
-	* Tiene el método main
+	* Entidades o Clases
+		* Terreno 
+		* Ejecutor
+	* Terreno, tiene los siguientes atributos
+		* costo_terreno
+		* ancho
+		* largo
+		* area
+		* valorMetroCuadrado
+	* Ejecutor (clase de prueba)
+		* Tiene el método main
 
 > [!Note]
 > - Para interactuar en el test/verificación/ejecución (clases base vs ejecutor), use los métodos **set()** generando valores aleatorios para el ingreso de datos, y **get()** _(unificandos/invocados en el **toString()**)_.
 
 ## Problema 2
 
-Elaborar una solución que lea una cantidad de horas e imprima su equivalente en minutos, segundos, días.
+- Elaborar una solución que lea una cantidad de horas e imprima su equivalente en minutos, segundos, días.
 
-* Entididades o Clases
+	* Entididades o Clases
+		* EquivalenteHora
+		* Ejecutor (clase de prueba)
 	* EquivalenteHora
-	* Ejecutor (clase de prueba)
-* EquivalenteHora
-	* horas
-	* minutos
-	* segundos
-	* dias	
-* Ejecutor (clase de prueba) 
-	* Tiene el método main
+		* horas
+		* minutos
+		* segundos
+		* dias	
+	* Ejecutor (clase de prueba) 
+		* Tiene el método main
 
 > [!Note]
 > - Para interactuar en el test/verificación/ejecución (clases base vs ejecutor), no use _**get()**_ o _**set()**_, en su lugar use sobrecarga de constructores, así como el _**toString()**_.
 
 ## Problema 3
 
-Se necesita representar una entidad que permite administrar Instituciones Educativas. Cada institución tiene como características: nombre, tipo de institución, número de alumnos, número de docentes, número de sedes, gastos proyectados por estudiante, presupuesto. El presupuesto es igual a la cantidad de alumnos de la institución por el gato proyectado por estudiante.
+- Se necesita representar una entidad que permite administrar Instituciones Educativas. Cada institución tiene como características: nombre, tipo de institución, número de alumnos, número de docentes, número de sedes, gastos proyectados por estudiante, presupuesto. El presupuesto es igual a la cantidad de alumnos de la institución por el gato proyectado por estudiante.
 
 > [!Note]
 > - Luego del análisis, modele y codifique su solución con las clases necesarias. Interactúe en la prueba, respetando el _MVC_. Use libremente _**set()**_, _**get()**_, _**constructores**_ y/o _**toString()**_.
 
 ## Problema 4
 
-Para un sistema, es necesario abstraer las características de dispositivos electrónicos _Equipo celulares_. Cada Equipo Celular tienen como características: sistema operativo, tamaño de pantalla, costo inicial, iva en porcentaje, iva del costo inicial costo final, dirección mac, información IMEI. El costo final del equipo es igual costo inicial más el iva del costo inicial. 
+- Para un sistema, es necesario abstraer las características de dispositivos electrónicos _Equipo celulares_. Cada Equipo Celular tienen como características: sistema operativo, tamaño de pantalla, costo inicial, iva en porcentaje, iva del costo inicial costo final, dirección mac, información IMEI. El costo final del equipo es igual costo inicial más el iva del costo inicial. 
 Para un sistema, es necesario abstraer las características de dispositivos electrónicos _Equipo celulares_. Cada Equipo Celular tienen como características: sistema operativo, tamaño de pantalla, costo inicial, iva en porcentaje, costo inicial con iva, costo final, dirección mac, información IMEI. El costo final del equipo es igual costo inicial más el iva del costo inicial. 
 
 > [!Note]
@@ -94,14 +94,14 @@ Para un sistema, es necesario abstraer las características de dispositivos elec
 
 ## Problema 9
 
-Diseñe una clase en UML y posteriormente codifíquela, en la cual se represente un emprendimiento en la ciudad de Loja, considerando que cada emprendimiento posee un nombre comercial, RUC, sector económico (gastronomía, tecnología, moda, etc.), propietario, y ubicación. Además, debe contar con atributos que permitan registrar su fecha de inicio de actividades y capital inicial. La clase debe incluir métodos para actualizar información del emprendimiento, calcular su antigüedad en años y determinar si es un micro, pequeño o mediano negocio en función de su capital.
+- Diseñe una clase en UML y posteriormente codifíquela, en la cual se represente un emprendimiento en la ciudad de Loja, considerando que cada emprendimiento posee un nombre comercial, RUC, sector económico (gastronomía, tecnología, moda, etc.), propietario, y ubicación. Además, debe contar con atributos que permitan registrar su fecha de inicio de actividades y capital inicial. La clase debe incluir métodos para actualizar información del emprendimiento, calcular su antigüedad en años y determinar si es un micro, pequeño o mediano negocio en función de su capital.
 
 > [!Note]
 > - Como resultado de su análisis, determinar los niveles de acceso para los datos de los objetos involucrados (atributos, constructores y métodos).
 
 ## Problema 10
 
-Diseñe una clase en UML denominada CandidatoPresidencial para modelar a los aspirantes a la presidencia de Ecuador en las elecciones de 2025. La clase debe incluir atributos esenciales como nombre, edad, partido político, plan de gobierno y número de propuestas clave. Implemente métodos para modificar y obtener esta información, además de un método que permita validar si el candidato cumple con los requisitos de edad mínima según la legislación electoral. Sobrecargue los constructores para permitir la creación de objetos con diferentes niveles de detalle: por ejemplo, uno que solo reciba el nombre y el partido, y otro que incluya todos los atributos.
+- Diseñe una clase en UML denominada CandidatoPresidencial para modelar a los aspirantes a la presidencia de Ecuador en las elecciones de 2025. La clase debe incluir atributos esenciales como nombre, edad, partido político, plan de gobierno y número de propuestas clave. Implemente métodos para modificar y obtener esta información, además de un método que permita validar si el candidato cumple con los requisitos de edad mínima según la legislación electoral. Sobrecargue los constructores para permitir la creación de objetos con diferentes niveles de detalle: por ejemplo, uno que solo reciba el nombre y el partido, y otro que incluya todos los atributos.
 
 > [!Note]
 > - No olvide validar el funcionamiento de su solución con la base de prueba, que invoque los constructores sobre cargados y se constate las diferencias entre objetos. 
